@@ -1,0 +1,2 @@
+export type EstadoPedido = 'CREADO' | 'PAGADO' | 'EN_PREPARACION' | 'ENVIADO' | 'ENTREGADO' | 'CANCELADO'
+export type MetodoPago = 'TARJETA_CREDITO' | 'TARJETA_DEBITO' | 'PAYPAL' | 'TRANSFERENCIA_BANCARIA' 
